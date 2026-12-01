@@ -1,6 +1,15 @@
 {
   "anyworker-ai": [
     {
+      "sha": "beae43f7cdf605abb6433f8ebd6960366d6f26db",
+      "commit": {
+        "message": "🟩 anyworker.ai is up (200 in 3690 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T11:29:00Z"
+        }
+      }
+    },
+    {
       "sha": "f6efdc1a45d0d53eee8910a7b5425bf6877d55b6",
       "commit": {
         "message": "🟩 anyworker.ai is up (200 in 1747 ms) [skip ci] [upptime]",
@@ -242,18 +251,18 @@
           "date": "2026-11-11T00:09:12Z"
         }
       }
-    },
-    {
-      "sha": "4e89b2fd1b41cc534fa3c991a70cbda185e4a3f1",
-      "commit": {
-        "message": "🟩 anyworker.ai is up (200 in 1950 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-11T00:06:16Z"
-        }
-      }
     }
   ],
   "app-liveness": [
+    {
+      "sha": "887ab61c90ac0f11a449aa8ecb36b3c1e513059e",
+      "commit": {
+        "message": "🟩 App liveness is up (200 in 661 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T11:29:01Z"
+        }
+      }
+    },
     {
       "sha": "f17bb89cfaaab0c0c44ba4e2dd53c17308f86495",
       "commit": {
@@ -496,18 +505,18 @@
           "date": "2026-11-11T00:09:13Z"
         }
       }
-    },
-    {
-      "sha": "549d335d4dd93162e269d6c58e27c165d5f0ef27",
-      "commit": {
-        "message": "🟩 App liveness is up (200 in 774 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-11T00:06:19Z"
-        }
-      }
     }
   ],
   "app-readiness": [
+    {
+      "sha": "c0304e0a6cac01c9271b5858a276e06d9dc7e8a1",
+      "commit": {
+        "message": "🟩 App readiness is up (200 in 652 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T11:29:00Z"
+        }
+      }
+    },
     {
       "sha": "3c1c39f554d28e5e55acdd8609618b11933863e6",
       "commit": {
@@ -750,18 +759,18 @@
           "date": "2026-11-11T00:09:13Z"
         }
       }
-    },
-    {
-      "sha": "933d903afa8bddb444faf4255e023eaa94abd12b",
-      "commit": {
-        "message": "🟩 App readiness is up (200 in 711 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-11T00:06:17Z"
-        }
-      }
     }
   ],
   "deploy-panel": [
+    {
+      "sha": "d9bf21ea6e996fa6e2ba1dd8d61da4ee7472d20b",
+      "commit": {
+        "message": "🟩 Deploy panel is up (200 in 739 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T11:29:02Z"
+        }
+      }
+    },
     {
       "sha": "e859cd49fd40acbde97d262a90b6e96363c7baae",
       "commit": {
@@ -1004,18 +1013,18 @@
           "date": "2026-11-11T00:09:14Z"
         }
       }
-    },
-    {
-      "sha": "bf5c174d31c5d2e95e8116b07982710c90342dca",
-      "commit": {
-        "message": "🟩 Deploy panel is up (200 in 800 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-11T00:06:20Z"
-        }
-      }
     }
   ],
   "error-tracker": [
+    {
+      "sha": "b2100f0f4bf2a025bbb58c182f32853d3c6b881d",
+      "commit": {
+        "message": "🟩 Error tracker is up (200 in 849 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T11:29:03Z"
+        }
+      }
+    },
     {
       "sha": "dadf74a970c2b4582cef6b666adb9dfae5128e22",
       "commit": {
@@ -1258,18 +1267,18 @@
           "date": "2026-11-11T00:09:15Z"
         }
       }
-    },
-    {
-      "sha": "9bc63dfc864b194c6dfd8628cd3ac1ebae537189",
-      "commit": {
-        "message": "🟩 Error tracker is up (200 in 1089 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-11T00:06:21Z"
-        }
-      }
     }
   ],
   "files-nextcloud": [
+    {
+      "sha": "aa09aba0647be6f2d2e21b800d87c6bcc5cd95ee",
+      "commit": {
+        "message": "🟩 Files (Nextcloud) is up (200 in 1858 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T11:29:04Z"
+        }
+      }
+    },
     {
       "sha": "a02c25ba0fc60b0b86dba5e6256104b67b6d2a64",
       "commit": {
@@ -1512,18 +1521,18 @@
           "date": "2026-11-17T23:02:11Z"
         }
       }
-    },
-    {
-      "sha": "73848f3bd0b635c36100a979ba43a342080e392a",
-      "commit": {
-        "message": "🟩 Files (Nextcloud) is up (200 in 1855 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-17T04:56:59Z"
-        }
-      }
     }
   ],
   "mail": [
+    {
+      "sha": "7cf5cf6c0109c89e1b25839286123f4f8edf7040",
+      "commit": {
+        "message": "🟩 Mail is up (200 in 1850 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T11:29:06Z"
+        }
+      }
+    },
     {
       "sha": "b39c592a02832654d1158fa4d05751aeb9efc724",
       "commit": {
@@ -1764,15 +1773,6 @@
         "message": "🟩 Mail is up (200 in 2372 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-11-13T13:22:02Z"
-        }
-      }
-    },
-    {
-      "sha": "3fe73018727b0c27c1b1872b98cfd414f7d90372",
-      "commit": {
-        "message": "🟩 Mail is up (200 in 2071 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-13T13:07:05Z"
         }
       }
     }
