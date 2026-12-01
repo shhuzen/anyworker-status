@@ -1,6 +1,15 @@
 {
   "anyworker-ai": [
     {
+      "sha": "d95ff417aabe8412607357e0ee08de1d3502a026",
+      "commit": {
+        "message": "🟥 anyworker.ai is down (0 in 0 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T20:57:37Z"
+        }
+      }
+    },
+    {
       "sha": "beae43f7cdf605abb6433f8ebd6960366d6f26db",
       "commit": {
         "message": "🟩 anyworker.ai is up (200 in 3690 ms) [skip ci] [upptime]",
@@ -240,15 +249,6 @@
         "message": "🟩 anyworker.ai is up (200 in 1940 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-11-11T00:11:46Z"
-        }
-      }
-    },
-    {
-      "sha": "86de9414e39c3c57d0adc2747b43a64023bdbd0b",
-      "commit": {
-        "message": "🟩 anyworker.ai is up (200 in 1761 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-11T00:09:12Z"
         }
       }
     }
@@ -1525,6 +1525,15 @@
   ],
   "mail": [
     {
+      "sha": "770973999cc6fbd198d78bbd0ee0668d98d59dfb",
+      "commit": {
+        "message": "🟥 Mail is down (0 in 0 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-01T21:05:14Z"
+        }
+      }
+    },
+    {
       "sha": "7cf5cf6c0109c89e1b25839286123f4f8edf7040",
       "commit": {
         "message": "🟩 Mail is up (200 in 1850 ms) [skip ci] [upptime]",
@@ -1764,15 +1773,6 @@
         "message": "🟩 Mail is up (200 in 1930 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-11-13T13:33:47Z"
-        }
-      }
-    },
-    {
-      "sha": "b2d8bf8f04786cbaa63fec0ee286e19b3fa5956e",
-      "commit": {
-        "message": "🟩 Mail is up (200 in 2372 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-13T13:22:02Z"
         }
       }
     }
