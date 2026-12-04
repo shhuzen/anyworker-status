@@ -1,6 +1,15 @@
 {
   "anyworker-ai": [
     {
+      "sha": "c4720dbc065d2301dbf635cb64fc7c03e22bb974",
+      "commit": {
+        "message": "🟩 anyworker.ai is up (200 in 1670 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-04T22:05:40Z"
+        }
+      }
+    },
+    {
       "sha": "81ba6ea7a1833ef73a04c8690712f5cd53cef64d",
       "commit": {
         "message": "🟥 anyworker.ai is down (502 in 623 ms) [skip ci] [upptime]",
@@ -240,15 +249,6 @@
         "message": "🟩 anyworker.ai is up (200 in 1371 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-11-13T13:33:40Z"
-        }
-      }
-    },
-    {
-      "sha": "60c45ee3705b09c707769f1953a75c5e652df85e",
-      "commit": {
-        "message": "🟩 anyworker.ai is up (200 in 1980 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-13T13:21:54Z"
         }
       }
     }
