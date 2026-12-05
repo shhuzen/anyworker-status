@@ -255,6 +255,15 @@
   ],
   "app-liveness": [
     {
+      "sha": "dc15fe650298d8b46fde8a13ce274bb3186da634",
+      "commit": {
+        "message": "🟥 App liveness is down (0 in 0 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-05T17:25:15Z"
+        }
+      }
+    },
+    {
       "sha": "2def9f1faf75fe801501ad1d18dac4734831779a",
       "commit": {
         "message": "🟩 App liveness is up (200 in 480 ms) [skip ci] [upptime]",
@@ -494,15 +503,6 @@
         "message": "🟩 App liveness is up (200 in 649 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-11-13T13:06:59Z"
-        }
-      }
-    },
-    {
-      "sha": "24dff295b01982572c9bb975b2e174e52025a69f",
-      "commit": {
-        "message": "🟩 App liveness is up (200 in 731 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-13T13:04:53Z"
         }
       }
     }
@@ -1525,6 +1525,15 @@
   ],
   "mail": [
     {
+      "sha": "9076b48da589280411e2f23180d6bd7651fbc000",
+      "commit": {
+        "message": "🟥 Mail is down (0 in 0 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-05T17:42:19Z"
+        }
+      }
+    },
+    {
       "sha": "908ec83566dcd8f326423c182481288ae04ed038",
       "commit": {
         "message": "🟩 Mail is up (200 in 1489 ms) [skip ci] [upptime]",
@@ -1764,15 +1773,6 @@
         "message": "🟩 Mail is up (200 in 2082 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-11-23T03:29:56Z"
-        }
-      }
-    },
-    {
-      "sha": "8f40abbd90b30762770159cd331b8f23602cd477",
-      "commit": {
-        "message": "🟩 Mail is up (200 in 2087 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-22T02:48:07Z"
         }
       }
     }
