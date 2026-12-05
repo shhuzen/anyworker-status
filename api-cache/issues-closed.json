@@ -1,29 +1,5 @@
 [
   {
-    "number": 24,
-    "title": "🛑 Files (Nextcloud) is down",
-    "state": "closed",
-    "created_at": "2026-12-05T23:01:30Z",
-    "closed_at": "2026-12-05T23:06:24Z",
-    "updated_at": "2026-12-05T23:06:25Z",
-    "comments": 1,
-    "html_url": "https://github.com/shhuzen/anyworker-status/issues/24",
-    "body": "In [`f2a3bbf`](https://github.com/shhuzen/anyworker-status/commit/f2a3bbfea643a7a65257c1812609846715baaee4\n), Files (Nextcloud) (https://disk.anyworker.ai) was **down**:\n- HTTP code: 503\n- Response time: 1365 ms\n",
-    "labels": [
-      {
-        "name": "status"
-      },
-      {
-        "name": "files-nextcloud"
-      }
-    ],
-    "user": {
-      "login": "shhuzen",
-      "html_url": "https://github.com/shhuzen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
-    }
-  },
-  {
     "number": 23,
     "title": "🛑 Mail is down",
     "state": "closed",
