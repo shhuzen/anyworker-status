@@ -1,5 +1,29 @@
 [
   {
+    "number": 21,
+    "title": "🛑 App liveness is down",
+    "state": "closed",
+    "created_at": "2026-12-04T21:46:56Z",
+    "closed_at": "2026-12-05T17:42:42Z",
+    "updated_at": "2026-12-05T17:42:43Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/21",
+    "body": "In [`8771529`](https://github.com/shhuzen/anyworker-status/commit/8771529f4f4cef163c54c59487bde885203a57a1\n), App liveness (https://anyworker.ai/healthz) was **down**:\n- HTTP code: 502\n- Response time: 30772 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "app-liveness"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 20,
     "title": "🛑 Mail is down",
     "state": "closed",
