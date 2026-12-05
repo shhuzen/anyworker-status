@@ -255,6 +255,15 @@
   ],
   "app-liveness": [
     {
+      "sha": "97da0bb8c0ad51e8643ba325d1786d9ee2f12751",
+      "commit": {
+        "message": "🟩 App liveness is up (200 in 645 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-05T17:42:41Z"
+        }
+      }
+    },
+    {
       "sha": "dc15fe650298d8b46fde8a13ce274bb3186da634",
       "commit": {
         "message": "🟥 App liveness is down (0 in 0 ms) [skip ci] [upptime]",
@@ -494,15 +503,6 @@
         "message": "🟩 App liveness is up (200 in 798 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-11-13T13:21:56Z"
-        }
-      }
-    },
-    {
-      "sha": "65b01f0cb370aab2fb220e93fe15281245a16bfc",
-      "commit": {
-        "message": "🟩 App liveness is up (200 in 649 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-11-13T13:06:59Z"
         }
       }
     }
