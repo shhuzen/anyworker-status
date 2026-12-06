@@ -1,5 +1,29 @@
 [
   {
+    "number": 27,
+    "title": "🛑 App readiness is down",
+    "state": "open",
+    "created_at": "2026-12-06T07:51:14Z",
+    "closed_at": null,
+    "updated_at": "2026-12-06T07:51:15Z",
+    "comments": 0,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/27",
+    "body": "In [`348a22e`](https://github.com/shhuzen/anyworker-status/commit/348a22e6d5e5e515a1367f325f09018c98c877a1\n), App readiness (https://anyworker.ai/readyz) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "app-readiness"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 26,
     "title": "🛑 Mail is down",
     "state": "open",
