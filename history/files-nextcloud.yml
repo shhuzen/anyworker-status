@@ -1,7 +1,7 @@
 url: https://disk.anyworker.ai
-status: up
-code: 200
-responseTime: 1628
-lastUpdated: 2026-12-09T07:28:10.573Z
+status: down
+code: 503
+responseTime: 914
+lastUpdated: 2026-12-10T23:04:02.444Z
 startTime: 2026-11-11T00:06:22.114Z
 generator: Upptime <https://github.com/upptime/upptime>
