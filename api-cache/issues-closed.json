@@ -1,5 +1,29 @@
 [
   {
+    "number": 39,
+    "title": "🛑 Mail is down",
+    "state": "closed",
+    "created_at": "2026-12-13T17:09:31Z",
+    "closed_at": "2026-12-13T18:06:21Z",
+    "updated_at": "2026-12-13T18:06:22Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/39",
+    "body": "In [`934c30d`](https://github.com/shhuzen/anyworker-status/commit/934c30de6eccde79792569e66e9a56a85048714e\n), Mail (https://mail.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "mail"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 36,
     "title": "🛑 Files (Nextcloud) is down",
     "state": "closed",
