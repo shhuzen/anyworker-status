@@ -1525,6 +1525,24 @@
   ],
   "mail": [
     {
+      "sha": "5efc735297fd330a86983a96a9442ec5c22b79a7",
+      "commit": {
+        "message": "🟩 Mail is up (200 in 2168 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-14T10:15:33Z"
+        }
+      }
+    },
+    {
+      "sha": "59acbd19ea2b6650f99b72e206c7e5b497bf6b2d",
+      "commit": {
+        "message": "🟥 Mail is down (0 in 0 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-14T10:15:02Z"
+        }
+      }
+    },
+    {
       "sha": "9b5b2d07a8cae6dc3d27f24ee8c4f31db7944095",
       "commit": {
         "message": "🟩 Mail is up (200 in 2399 ms) [skip ci] [upptime]",
@@ -1755,24 +1773,6 @@
         "message": "🟩 Mail is up (200 in 1969 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-12-05T17:42:50Z"
-        }
-      }
-    },
-    {
-      "sha": "9076b48da589280411e2f23180d6bd7651fbc000",
-      "commit": {
-        "message": "🟥 Mail is down (0 in 0 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-12-05T17:42:19Z"
-        }
-      }
-    },
-    {
-      "sha": "908ec83566dcd8f326423c182481288ae04ed038",
-      "commit": {
-        "message": "🟩 Mail is up (200 in 1489 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-12-05T04:03:40Z"
         }
       }
     }
