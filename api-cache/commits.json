@@ -1271,6 +1271,24 @@
   ],
   "files-nextcloud": [
     {
+      "sha": "43ca526ec58f4f6960fec8d32b60edada904f795",
+      "commit": {
+        "message": "🟩 Files (Nextcloud) is up (200 in 1998 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-15T05:10:06Z"
+        }
+      }
+    },
+    {
+      "sha": "a3d34ee3fb61f518db57d2088a9d0d4ba3ebf08e",
+      "commit": {
+        "message": "🟥 Files (Nextcloud) is down (0 in 0 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-15T05:09:06Z"
+        }
+      }
+    },
+    {
       "sha": "ad1162f9e7d35cd8027efea3ecc4d88d874203a9",
       "commit": {
         "message": "🟩 Files (Nextcloud) is up (200 in 2092 ms) [skip ci] [upptime]",
@@ -1501,24 +1519,6 @@
         "message": "🟩 Files (Nextcloud) is up (200 in 8642 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-12-04T22:01:25Z"
-        }
-      }
-    },
-    {
-      "sha": "660bd755cb81a6347e7b9d5fd1ad84c9fb2482f6",
-      "commit": {
-        "message": "🟥 Files (Nextcloud) is down (502 in 34934 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-12-04T21:35:43Z"
-        }
-      }
-    },
-    {
-      "sha": "f0bc0b220f8a4c756b08f793fe524e1408a9ef2f",
-      "commit": {
-        "message": "🟩 Files (Nextcloud) is up (200 in 1575 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-12-04T11:25:55Z"
         }
       }
     }
