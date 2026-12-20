@@ -11,6 +11,46 @@
   Loaded before the page's own code: from .upptimerc.yml (status-website.scripts)
   on the front page, and from assets/history/<service>.html on service pages.
 */
+
+/*
+  Shared origin. shhuzen.github.io hosts other sites next to this one (for
+  example /quran/, an offline app with its own service worker and caches), and
+  they all share service workers and Cache Storage.
+
+  Upptime's page footer, which we cannot edit, unregisters EVERY service worker
+  and deletes EVERY cache on the origin. This runs before that footer and
+  narrows both calls to this site: only registrations under /anyworker-status/
+  and only this site's own caches (Sapper names them cache<time> and
+  offline<time>). See AGENTS.md.
+*/
+(function () {
+  if (typeof window === "undefined" || window.__awSharedOrigin) return;
+  window.__awSharedOrigin = true;
+  var SCOPE = location.origin + "/anyworker-status/";
+  var OWN_CACHE = /^(cache|offline)\d+$/;
+  try {
+    var sw = navigator.serviceWorker;
+    if (sw && sw.getRegistrations) {
+      var getRegs = sw.getRegistrations.bind(sw);
+      sw.getRegistrations = function () {
+        return getRegs().then(function (regs) {
+          return regs.filter(function (r) { return r.scope.indexOf(SCOPE) === 0; });
+        });
+      };
+    }
+    if (window.caches && caches.keys) {
+      var keys = caches.keys.bind(caches);
+      caches.keys = function () {
+        return keys().then(function (ks) {
+          return ks.filter(function (k) { return OWN_CACHE.test(k); });
+        });
+      };
+    }
+  } catch (e) {
+    // a browser without these APIs: nothing to protect
+  }
+})();
+
 (function () {
   if (typeof window === "undefined" || window.__awApiCache || !window.fetch) return;
   window.__awApiCache = true;
