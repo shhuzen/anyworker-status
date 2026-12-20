@@ -240,6 +240,30 @@
     }
   },
   {
+    "number": 37,
+    "title": "🛑 App liveness is down",
+    "state": "closed",
+    "created_at": "2026-12-13T16:50:01Z",
+    "closed_at": "2026-12-20T03:55:24Z",
+    "updated_at": "2026-12-20T03:55:24Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/37",
+    "body": "In [`69567ad`](https://github.com/shhuzen/anyworker-status/commit/69567ad407bc6a30e24d317e9cea8a951b9fffb4\n), App liveness (https://anyworker.ai/healthz) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "app-liveness"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 36,
     "title": "🛑 Files (Nextcloud) is down",
     "state": "closed",
@@ -351,6 +375,54 @@
       },
       {
         "name": "mail"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
+    "number": 30,
+    "title": "🛑 anyworker.ai is down",
+    "state": "closed",
+    "created_at": "2026-12-10T09:53:21Z",
+    "closed_at": "2026-12-20T03:55:18Z",
+    "updated_at": "2026-12-20T03:55:18Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/30",
+    "body": "In [`d86fdd6`](https://github.com/shhuzen/anyworker-status/commit/d86fdd6323d9d133fda4f012fdf0b1e1aad662cf\n), anyworker.ai (https://anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "anyworker-ai"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
+    "number": 27,
+    "title": "🛑 App readiness is down",
+    "state": "closed",
+    "created_at": "2026-12-06T07:51:14Z",
+    "closed_at": "2026-12-20T03:55:21Z",
+    "updated_at": "2026-12-20T03:55:22Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/27",
+    "body": "In [`348a22e`](https://github.com/shhuzen/anyworker-status/commit/348a22e6d5e5e515a1367f325f09018c98c877a1\n), App readiness (https://anyworker.ai/readyz) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "app-readiness"
       }
     ],
     "user": {

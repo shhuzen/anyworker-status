@@ -50,11 +50,11 @@
   {
     "number": 50,
     "title": "🛑 Error tracker is down",
-    "state": "open",
+    "state": "closed",
     "created_at": "2026-12-18T03:23:04Z",
-    "closed_at": null,
-    "updated_at": "2026-12-18T03:23:05Z",
-    "comments": 0,
+    "closed_at": "2026-12-20T03:55:30Z",
+    "updated_at": "2026-12-20T03:55:30Z",
+    "comments": 1,
     "html_url": "https://github.com/shhuzen/anyworker-status/issues/50",
     "body": "In [`7982f06`](https://github.com/shhuzen/anyworker-status/commit/7982f06f5bf0e252da82d06f6ac6bc96ca765b89\n), Error tracker (https://errors.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
     "labels": [
@@ -72,85 +72,13 @@
     }
   },
   {
-    "number": 37,
-    "title": "🛑 App liveness is down",
-    "state": "open",
-    "created_at": "2026-12-13T16:50:01Z",
-    "closed_at": null,
-    "updated_at": "2026-12-13T16:50:02Z",
-    "comments": 0,
-    "html_url": "https://github.com/shhuzen/anyworker-status/issues/37",
-    "body": "In [`69567ad`](https://github.com/shhuzen/anyworker-status/commit/69567ad407bc6a30e24d317e9cea8a951b9fffb4\n), App liveness (https://anyworker.ai/healthz) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-    "labels": [
-      {
-        "name": "status"
-      },
-      {
-        "name": "app-liveness"
-      }
-    ],
-    "user": {
-      "login": "shhuzen",
-      "html_url": "https://github.com/shhuzen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
-    }
-  },
-  {
-    "number": 30,
-    "title": "🛑 anyworker.ai is down",
-    "state": "open",
-    "created_at": "2026-12-10T09:53:21Z",
-    "closed_at": null,
-    "updated_at": "2026-12-10T09:53:23Z",
-    "comments": 0,
-    "html_url": "https://github.com/shhuzen/anyworker-status/issues/30",
-    "body": "In [`d86fdd6`](https://github.com/shhuzen/anyworker-status/commit/d86fdd6323d9d133fda4f012fdf0b1e1aad662cf\n), anyworker.ai (https://anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-    "labels": [
-      {
-        "name": "status"
-      },
-      {
-        "name": "anyworker-ai"
-      }
-    ],
-    "user": {
-      "login": "shhuzen",
-      "html_url": "https://github.com/shhuzen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
-    }
-  },
-  {
-    "number": 27,
-    "title": "🛑 App readiness is down",
-    "state": "open",
-    "created_at": "2026-12-06T07:51:14Z",
-    "closed_at": null,
-    "updated_at": "2026-12-06T07:51:15Z",
-    "comments": 0,
-    "html_url": "https://github.com/shhuzen/anyworker-status/issues/27",
-    "body": "In [`348a22e`](https://github.com/shhuzen/anyworker-status/commit/348a22e6d5e5e515a1367f325f09018c98c877a1\n), App readiness (https://anyworker.ai/readyz) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-    "labels": [
-      {
-        "name": "status"
-      },
-      {
-        "name": "app-readiness"
-      }
-    ],
-    "user": {
-      "login": "shhuzen",
-      "html_url": "https://github.com/shhuzen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
-    }
-  },
-  {
     "number": 8,
     "title": "🛑 Deploy panel is down",
-    "state": "open",
+    "state": "closed",
     "created_at": "2026-11-22T11:52:57Z",
-    "closed_at": null,
-    "updated_at": "2026-11-22T11:52:58Z",
-    "comments": 0,
+    "closed_at": "2026-12-20T03:55:27Z",
+    "updated_at": "2026-12-20T03:55:27Z",
+    "comments": 1,
     "html_url": "https://github.com/shhuzen/anyworker-status/issues/8",
     "body": "In [`b9b026a`](https://github.com/shhuzen/anyworker-status/commit/b9b026abbc2060c920f1cefe2c017aab994301d8\n), Deploy panel (https://admin.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
     "labels": [
