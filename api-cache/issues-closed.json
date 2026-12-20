@@ -1,5 +1,53 @@
 [
   {
+    "number": 68,
+    "title": "🛑 App liveness is down",
+    "state": "closed",
+    "created_at": "2026-12-20T22:18:23Z",
+    "closed_at": "2026-12-20T23:41:37Z",
+    "updated_at": "2026-12-20T23:41:38Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/68",
+    "body": "In [`c5f1489`](https://github.com/shhuzen/anyworker-status/commit/c5f1489e99545d2235af3b806debe497e3876764\n), App liveness (https://anyworker.ai/healthz) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "app-liveness"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
+    "number": 67,
+    "title": "🛑 App readiness is down",
+    "state": "closed",
+    "created_at": "2026-12-20T22:13:30Z",
+    "closed_at": "2026-12-20T23:41:33Z",
+    "updated_at": "2026-12-20T23:41:34Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/67",
+    "body": "In [`2a84cea`](https://github.com/shhuzen/anyworker-status/commit/2a84cea1eecd7d84565a930573b6fe918540a010\n), App readiness (https://anyworker.ai/readyz) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "app-readiness"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 66,
     "title": "🛑 Mail is down",
     "state": "closed",
