@@ -1,5 +1,29 @@
 [
   {
+    "number": 70,
+    "title": "🛑 Error tracker is down",
+    "state": "open",
+    "created_at": "2026-12-20T22:28:10Z",
+    "closed_at": null,
+    "updated_at": "2026-12-20T22:28:11Z",
+    "comments": 0,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/70",
+    "body": "In [`232ee0a`](https://github.com/shhuzen/anyworker-status/commit/232ee0ab8eccfa49a51f6b249a562760bcd7d4dc\n), Error tracker (https://errors.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "error-tracker"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 69,
     "title": "🛑 Deploy panel is down",
     "state": "open",
