@@ -1,5 +1,29 @@
 [
   {
+    "number": 74,
+    "title": "🛑 App liveness is down",
+    "state": "open",
+    "created_at": "2026-12-21T00:35:44Z",
+    "closed_at": null,
+    "updated_at": "2026-12-21T00:35:45Z",
+    "comments": 0,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/74",
+    "body": "In [`f1625a7`](https://github.com/shhuzen/anyworker-status/commit/f1625a77ada50c42a62a8c6c3f1238bb53f645c1\n), App liveness (https://anyworker.ai/healthz) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "app-liveness"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 73,
     "title": "🛑 App readiness is down",
     "state": "open",
