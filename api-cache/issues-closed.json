@@ -1,5 +1,53 @@
 [
   {
+    "number": 101,
+    "title": "🛑 Files (Nextcloud) is down",
+    "state": "closed",
+    "created_at": "2026-12-22T19:32:06Z",
+    "closed_at": "2026-12-22T20:23:29Z",
+    "updated_at": "2026-12-22T20:23:29Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/101",
+    "body": "In [`42fb093`](https://github.com/shhuzen/anyworker-status/commit/42fb0937949028cf25a48266a7d4a84033f232d4\n), Files (Nextcloud) (https://disk.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "files-nextcloud"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
+    "number": 100,
+    "title": "🛑 Error tracker is down",
+    "state": "closed",
+    "created_at": "2026-12-22T19:27:13Z",
+    "closed_at": "2026-12-22T20:23:23Z",
+    "updated_at": "2026-12-22T20:23:24Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/100",
+    "body": "In [`11e1e8e`](https://github.com/shhuzen/anyworker-status/commit/11e1e8ef74fcac6d9c90811a7c618f2fe27073b4\n), Error tracker (https://errors.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "error-tracker"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 96,
     "title": "🛑 Error tracker is down",
     "state": "closed",
