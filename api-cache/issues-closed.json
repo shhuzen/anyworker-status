@@ -1,5 +1,77 @@
 [
   {
+    "number": 90,
+    "title": "🛑 Mail is down",
+    "state": "closed",
+    "created_at": "2026-12-22T00:36:37Z",
+    "closed_at": "2026-12-22T02:37:13Z",
+    "updated_at": "2026-12-22T02:37:13Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/90",
+    "body": "In [`5febe7f`](https://github.com/shhuzen/anyworker-status/commit/5febe7fb20801f43b0ec8967bb32bb64cbcfde5c\n), Mail (https://mail.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "mail"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
+    "number": 89,
+    "title": "🛑 Files (Nextcloud) is down",
+    "state": "closed",
+    "created_at": "2026-12-22T00:31:43Z",
+    "closed_at": "2026-12-22T02:37:08Z",
+    "updated_at": "2026-12-22T02:37:09Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/89",
+    "body": "In [`8f28103`](https://github.com/shhuzen/anyworker-status/commit/8f2810342a02153a5df238421ec086b4b1a2fee9\n), Files (Nextcloud) (https://disk.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "files-nextcloud"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
+    "number": 88,
+    "title": "🛑 Error tracker is down",
+    "state": "closed",
+    "created_at": "2026-12-22T00:26:50Z",
+    "closed_at": "2026-12-22T02:37:03Z",
+    "updated_at": "2026-12-22T02:37:05Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/88",
+    "body": "In [`32206fe`](https://github.com/shhuzen/anyworker-status/commit/32206fe73ef6d33c32b0ea198e3fb5b71477ae1f\n), Error tracker (https://errors.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "error-tracker"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 87,
     "title": "🛑 Deploy panel is down",
     "state": "closed",
