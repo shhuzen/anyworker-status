@@ -1,5 +1,29 @@
 [
   {
+    "number": 87,
+    "title": "🛑 Deploy panel is down",
+    "state": "open",
+    "created_at": "2026-12-22T00:21:57Z",
+    "closed_at": null,
+    "updated_at": "2026-12-22T00:21:58Z",
+    "comments": 0,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/87",
+    "body": "In [`d93cf32`](https://github.com/shhuzen/anyworker-status/commit/d93cf322dd4dadf0fbddbab14a446ea3c90c4ccc\n), Deploy panel (https://admin.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "deploy-panel"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 86,
     "title": "🛑 App liveness is down",
     "state": "open",
