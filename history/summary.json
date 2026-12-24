@@ -7,7 +7,7 @@
     "status": "up",
     "uptime": "37.90%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "35.82%",
+    "uptimeWeek": "35.83%",
     "uptimeMonth": "31.38%",
     "uptimeYear": "37.90%",
     "time": 1738,
@@ -83,7 +83,7 @@
       "2026-12-21": 1236,
       "2026-12-22": 568,
       "2026-12-23": 1410,
-      "2026-12-24": 1121
+      "2026-12-24": 1122
     }
   },
   {
@@ -177,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/errors.anyworker.ai.ico",
     "slug": "error-tracker",
     "status": "up",
-    "uptime": "60.44%",
+    "uptime": "60.43%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "25.64%",
-    "uptimeMonth": "43.07%",
-    "uptimeYear": "60.44%",
+    "uptimeMonth": "43.06%",
+    "uptimeYear": "60.43%",
     "time": 922,
     "timeDay": 1026,
     "timeWeek": 956,
@@ -260,15 +260,15 @@
     "url": "https://mail.anyworker.ai",
     "icon": "https://icons.duckduckgo.com/ip3/mail.anyworker.ai.ico",
     "slug": "mail",
-    "status": "down",
+    "status": "up",
     "uptime": "63.37%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "52.54%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "52.53%",
     "uptimeMonth": "67.87%",
     "uptimeYear": "63.37%",
     "time": 2099,
-    "timeDay": 2276,
-    "timeWeek": 2276,
+    "timeDay": 2190,
+    "timeWeek": 2268,
     "timeMonth": 2106,
     "timeYear": 2099,
     "dailyMinutesDown": {
@@ -300,7 +300,7 @@
       "2026-12-21": 593,
       "2026-12-22": 397,
       "2026-12-23": 78,
-      "2026-12-24": 0
+      "2026-12-24": 1
     }
   }
 ]
