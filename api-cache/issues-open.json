@@ -1,5 +1,29 @@
 [
   {
+    "number": 123,
+    "title": "🛑 anyworker.ai is down",
+    "state": "open",
+    "created_at": "2026-12-27T09:04:49Z",
+    "closed_at": null,
+    "updated_at": "2026-12-27T09:04:51Z",
+    "comments": 0,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/123",
+    "body": "In [`07221b6`](https://github.com/shhuzen/anyworker-status/commit/07221b6c0415674258e33dc1d3a4ff5ae558a2a5\n), anyworker.ai (https://anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "anyworker-ai"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 121,
     "title": "🛑 Files (Nextcloud) is down",
     "state": "open",
