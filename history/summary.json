@@ -7,7 +7,7 @@
     "status": "up",
     "uptime": "39.94%",
     "uptimeDay": "20.08%",
-    "uptimeWeek": "56.81%",
+    "uptimeWeek": "56.79%",
     "uptimeMonth": "38.59%",
     "uptimeYear": "39.94%",
     "time": 1764,
@@ -48,7 +48,7 @@
       "2026-12-21": 1349,
       "2026-12-27": 1151,
       "2026-12-26": 330,
-      "2026-12-28": 55
+      "2026-12-28": 58
     }
   },
   {
@@ -90,7 +90,7 @@
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
-      "2026-12-28": 48
+      "2026-12-28": 50
     }
   },
   {
@@ -100,8 +100,8 @@
     "slug": "app-liveness",
     "status": "up",
     "uptime": "72.17%",
-    "uptimeDay": "86.14%",
-    "uptimeWeek": "23.17%",
+    "uptimeDay": "86.29%",
+    "uptimeWeek": "23.19%",
     "uptimeMonth": "56.97%",
     "uptimeYear": "72.17%",
     "time": 682,
@@ -136,8 +136,8 @@
     "slug": "deploy-panel",
     "status": "up",
     "uptime": "28.95%",
-    "uptimeDay": "86.14%",
-    "uptimeWeek": "26.53%",
+    "uptimeDay": "86.29%",
+    "uptimeWeek": "26.55%",
     "uptimeMonth": "8.37%",
     "uptimeYear": "28.95%",
     "time": 721,
@@ -191,8 +191,8 @@
     "slug": "error-tracker",
     "status": "up",
     "uptime": "58.08%",
-    "uptimeDay": "86.14%",
-    "uptimeWeek": "28.74%",
+    "uptimeDay": "86.28%",
+    "uptimeWeek": "28.76%",
     "uptimeMonth": "35.18%",
     "uptimeYear": "58.08%",
     "time": 927,
@@ -232,17 +232,17 @@
     "url": "https://disk.anyworker.ai",
     "icon": "https://icons.duckduckgo.com/ip3/disk.anyworker.ai.ico",
     "slug": "files-nextcloud",
-    "status": "down",
+    "status": "up",
     "uptime": "71.78%",
-    "uptimeDay": "3.91%",
-    "uptimeWeek": "52.74%",
+    "uptimeDay": "4.03%",
+    "uptimeWeek": "52.76%",
     "uptimeMonth": "67.46%",
     "uptimeYear": "71.78%",
-    "time": 2174,
-    "timeDay": 2235,
-    "timeWeek": 1792,
-    "timeMonth": 2423,
-    "timeYear": 2174,
+    "time": 2168,
+    "timeDay": 1875,
+    "timeWeek": 1776,
+    "timeMonth": 2408,
+    "timeYear": 2168,
     "dailyMinutesDown": {
       "2026-11-18": 599,
       "2026-11-24": 452,
@@ -271,7 +271,7 @@
       "2026-12-23": 1067,
       "2026-12-27": 1383,
       "2026-12-26": 960,
-      "2026-12-28": 55
+      "2026-12-28": 56
     }
   },
   {
@@ -280,11 +280,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mail.anyworker.ai.ico",
     "slug": "mail",
     "status": "up",
-    "uptime": "64.00%",
-    "uptimeDay": "80.35%",
-    "uptimeWeek": "76.64%",
+    "uptime": "64.01%",
+    "uptimeDay": "80.50%",
+    "uptimeWeek": "76.66%",
     "uptimeMonth": "66.81%",
-    "uptimeYear": "64.00%",
+    "uptimeYear": "64.01%",
     "time": 2127,
     "timeDay": 2534,
     "timeWeek": 2342,
