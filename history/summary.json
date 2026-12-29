@@ -60,7 +60,7 @@
     "status": "up",
     "uptime": "56.56%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "18.52%",
+    "uptimeWeek": "18.51%",
     "uptimeMonth": "30.95%",
     "uptimeYear": "56.56%",
     "time": 696,
@@ -103,7 +103,7 @@
     "status": "up",
     "uptime": "72.93%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "37.87%",
+    "uptimeWeek": "37.88%",
     "uptimeMonth": "56.97%",
     "uptimeYear": "72.93%",
     "time": 681,
@@ -193,9 +193,9 @@
     "slug": "error-tracker",
     "status": "up",
     "uptime": "57.56%",
-    "uptimeDay": "20.09%",
+    "uptimeDay": "20.03%",
     "uptimeWeek": "28.62%",
-    "uptimeMonth": "32.56%",
+    "uptimeMonth": "32.55%",
     "uptimeYear": "57.56%",
     "time": 926,
     "timeDay": 899,
@@ -227,7 +227,7 @@
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
-      "2026-12-29": 508,
+      "2026-12-29": 509,
       "2026-12-28": 643
     }
   },
@@ -239,7 +239,7 @@
     "status": "up",
     "uptime": "71.13%",
     "uptimeDay": "41.52%",
-    "uptimeWeek": "55.19%",
+    "uptimeWeek": "55.18%",
     "uptimeMonth": "68.13%",
     "uptimeYear": "71.13%",
     "time": 2155,
@@ -276,7 +276,7 @@
       "2026-12-27": 1383,
       "2026-12-26": 960,
       "2026-12-28": 1001,
-      "2026-12-29": 42
+      "2026-12-29": 43
     }
   },
   {
@@ -284,17 +284,17 @@
     "url": "https://mail.anyworker.ai",
     "icon": "https://icons.duckduckgo.com/ip3/mail.anyworker.ai.ico",
     "slug": "mail",
-    "status": "down",
+    "status": "up",
     "uptime": "64.45%",
-    "uptimeDay": "74.31%",
+    "uptimeDay": "74.26%",
     "uptimeWeek": "82.23%",
     "uptimeMonth": "70.28%",
     "uptimeYear": "64.45%",
-    "time": 2141,
-    "timeDay": 2416,
-    "timeWeek": 2381,
+    "time": 2142,
+    "timeDay": 2384,
+    "timeWeek": 2374,
     "timeMonth": 2176,
-    "timeYear": 2141,
+    "timeYear": 2142,
     "dailyMinutesDown": {
       "2026-11-24": 453,
       "2026-11-23": 1440,
@@ -327,7 +327,7 @@
       "2026-12-27": 339,
       "2026-12-26": 950,
       "2026-12-28": 333,
-      "2026-12-29": 37
+      "2026-12-29": 38
     }
   }
 ]
