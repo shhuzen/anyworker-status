@@ -1,29 +1,5 @@
 [
   {
-    "number": 142,
-    "title": "🛑 Mail is down",
-    "state": "closed",
-    "created_at": "2026-12-29T19:18:00Z",
-    "closed_at": "2026-12-29T19:18:52Z",
-    "updated_at": "2026-12-29T19:18:53Z",
-    "comments": 1,
-    "html_url": "https://github.com/shhuzen/anyworker-status/issues/142",
-    "body": "In [`a4103eb`](https://github.com/shhuzen/anyworker-status/commit/a4103eb3200b77081927af6f03459f93bc2562cc\n), Mail (https://mail.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-    "labels": [
-      {
-        "name": "status"
-      },
-      {
-        "name": "mail"
-      }
-    ],
-    "user": {
-      "login": "shhuzen",
-      "html_url": "https://github.com/shhuzen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
-    }
-  },
-  {
     "number": 138,
     "title": "🛑 Mail is down",
     "state": "closed",
@@ -2391,6 +2367,30 @@
       },
       {
         "name": "files-nextcloud"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
+    "number": 8,
+    "title": "🛑 Deploy panel is down",
+    "state": "closed",
+    "created_at": "2026-11-22T11:52:57Z",
+    "closed_at": "2026-12-20T03:55:27Z",
+    "updated_at": "2026-12-20T03:55:27Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/8",
+    "body": "In [`b9b026a`](https://github.com/shhuzen/anyworker-status/commit/b9b026abbc2060c920f1cefe2c017aab994301d8\n), Deploy panel (https://admin.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "deploy-panel"
       }
     ],
     "user": {
