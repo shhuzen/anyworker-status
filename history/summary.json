@@ -48,7 +48,7 @@
       "2026-12-21": 1349,
       "2026-12-27": 1151,
       "2026-12-26": 330,
-      "2026-12-29": 639,
+      "2026-12-29": 640,
       "2026-12-28": 1440
     }
   },
@@ -91,7 +91,7 @@
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
-      "2026-12-29": 639,
+      "2026-12-29": 640,
       "2026-12-28": 1433
     }
   },
@@ -193,8 +193,8 @@
     "slug": "error-tracker",
     "status": "up",
     "uptime": "57.46%",
-    "uptimeDay": "10.94%",
-    "uptimeWeek": "27.32%",
+    "uptimeDay": "10.90%",
+    "uptimeWeek": "27.31%",
     "uptimeMonth": "32.25%",
     "uptimeYear": "57.46%",
     "time": 926,
@@ -227,7 +227,7 @@
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
-      "2026-12-29": 639,
+      "2026-12-29": 640,
       "2026-12-28": 643
     }
   },
@@ -236,17 +236,17 @@
     "url": "https://disk.anyworker.ai",
     "icon": "https://icons.duckduckgo.com/ip3/disk.anyworker.ai.ico",
     "slug": "files-nextcloud",
-    "status": "down",
+    "status": "up",
     "uptime": "70.99%",
-    "uptimeDay": "41.52%",
-    "uptimeWeek": "53.89%",
+    "uptimeDay": "41.53%",
+    "uptimeWeek": "53.88%",
     "uptimeMonth": "67.99%",
     "uptimeYear": "70.99%",
-    "time": 2155,
-    "timeDay": 1900,
-    "timeWeek": 1760,
-    "timeMonth": 2402,
-    "timeYear": 2155,
+    "time": 2166,
+    "timeDay": 2360,
+    "timeWeek": 1850,
+    "timeMonth": 2415,
+    "timeYear": 2166,
     "dailyMinutesDown": {
       "2026-11-18": 599,
       "2026-11-24": 452,
@@ -284,17 +284,17 @@
     "url": "https://mail.anyworker.ai",
     "icon": "https://icons.duckduckgo.com/ip3/mail.anyworker.ai.ico",
     "slug": "mail",
-    "status": "down",
+    "status": "up",
     "uptime": "64.52%",
-    "uptimeDay": "74.25%",
-    "uptimeWeek": "82.23%",
+    "uptimeDay": "74.22%",
+    "uptimeWeek": "82.22%",
     "uptimeMonth": "70.44%",
     "uptimeYear": "64.52%",
-    "time": 2142,
-    "timeDay": 2384,
-    "timeWeek": 2386,
-    "timeMonth": 2178,
-    "timeYear": 2142,
+    "time": 2141,
+    "timeDay": 2345,
+    "timeWeek": 2375,
+    "timeMonth": 2176,
+    "timeYear": 2141,
     "dailyMinutesDown": {
       "2026-11-24": 453,
       "2026-11-23": 1440,
@@ -327,7 +327,7 @@
       "2026-12-27": 339,
       "2026-12-26": 950,
       "2026-12-28": 333,
-      "2026-12-29": 38
+      "2026-12-29": 39
     }
   }
 ]
