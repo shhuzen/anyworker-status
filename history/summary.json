@@ -48,7 +48,7 @@
       "2026-12-21": 1349,
       "2026-12-27": 1151,
       "2026-12-26": 330,
-      "2026-12-29": 881,
+      "2026-12-29": 882,
       "2026-12-28": 1440
     }
   },
@@ -58,11 +58,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/anyworker.ai.ico",
     "slug": "app-readiness",
     "status": "up",
-    "uptime": "56.26%",
+    "uptime": "56.25%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "14.82%",
+    "uptimeWeek": "14.81%",
     "uptimeMonth": "30.10%",
-    "uptimeYear": "56.26%",
+    "uptimeYear": "56.25%",
     "time": 696,
     "timeDay": 689,
     "timeWeek": 702,
@@ -91,7 +91,7 @@
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
-      "2026-12-29": 881,
+      "2026-12-29": 882,
       "2026-12-28": 1433
     }
   },
@@ -227,7 +227,7 @@
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
-      "2026-12-29": 881,
+      "2026-12-29": 882,
       "2026-12-28": 643
     }
   },
@@ -238,7 +238,7 @@
     "slug": "files-nextcloud",
     "status": "up",
     "uptime": "71.09%",
-    "uptimeDay": "58.26%",
+    "uptimeDay": "58.31%",
     "uptimeWeek": "53.88%",
     "uptimeMonth": "67.99%",
     "uptimeYear": "71.09%",
@@ -284,17 +284,17 @@
     "url": "https://mail.anyworker.ai",
     "icon": "https://icons.duckduckgo.com/ip3/mail.anyworker.ai.ico",
     "slug": "mail",
-    "status": "down",
+    "status": "up",
     "uptime": "64.64%",
-    "uptimeDay": "79.41%",
-    "uptimeWeek": "82.23%",
+    "uptimeDay": "79.42%",
+    "uptimeWeek": "82.22%",
     "uptimeMonth": "70.44%",
     "uptimeYear": "64.64%",
-    "time": 2146,
-    "timeDay": 2323,
-    "timeWeek": 2387,
-    "timeMonth": 2184,
-    "timeYear": 2146,
+    "time": 2160,
+    "timeDay": 2466,
+    "timeWeek": 2430,
+    "timeMonth": 2203,
+    "timeYear": 2160,
     "dailyMinutesDown": {
       "2026-11-24": 453,
       "2026-11-23": 1440,
@@ -327,7 +327,7 @@
       "2026-12-27": 339,
       "2026-12-26": 950,
       "2026-12-28": 333,
-      "2026-12-29": 38
+      "2026-12-29": 39
     }
   }
 ]
