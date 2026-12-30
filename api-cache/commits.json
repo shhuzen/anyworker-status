@@ -1271,6 +1271,15 @@
   ],
   "files-nextcloud": [
     {
+      "sha": "91a2fd808c469ed521806ddf8270b388906deb4f",
+      "commit": {
+        "message": "🟥 Files (Nextcloud) is down (0 in 0 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-30T02:37:57Z"
+        }
+      }
+    },
+    {
       "sha": "5495d542d3ba47d27552f3174c5726da15d1b1eb",
       "commit": {
         "message": "🟩 Files (Nextcloud) is up (200 in 1900 ms) [skip ci] [upptime]",
@@ -1512,18 +1521,18 @@
           "date": "2026-12-22T08:32:31Z"
         }
       }
-    },
-    {
-      "sha": "8e83819abb70c3b697288b9d00f15b957137f0e7",
-      "commit": {
-        "message": "🟥 Files (Nextcloud) is down (0 in 0 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-12-22T08:22:22Z"
-        }
-      }
     }
   ],
   "mail": [
+    {
+      "sha": "0309d488641e7c7758634723c546d713f3342893",
+      "commit": {
+        "message": "🟥 Mail is down (0 in 0 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-30T02:42:51Z"
+        }
+      }
+    },
     {
       "sha": "20a5ca89b0aed13ffae042c1dc20da9cdb64a912",
       "commit": {
@@ -1764,15 +1773,6 @@
         "message": "🟩 Mail is up (200 in 2464 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-12-28T00:16:51Z"
-        }
-      }
-    },
-    {
-      "sha": "4c8079fb93232e83d5f19b5e3229757f7a247800",
-      "commit": {
-        "message": "🟥 Mail is down (0 in 0 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-12-27T23:59:13Z"
         }
       }
     }
