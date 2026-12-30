@@ -1,29 +1,5 @@
 [
   {
-    "number": 154,
-    "title": "🛑 Mail is down",
-    "state": "open",
-    "created_at": "2026-12-30T21:05:37Z",
-    "closed_at": null,
-    "updated_at": "2026-12-30T21:05:39Z",
-    "comments": 0,
-    "html_url": "https://github.com/shhuzen/anyworker-status/issues/154",
-    "body": "In [`632a6e9`](https://github.com/shhuzen/anyworker-status/commit/632a6e9db86cbe167ea7ef16d9347a719d2b32d8\n), Mail (https://mail.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-    "labels": [
-      {
-        "name": "status"
-      },
-      {
-        "name": "mail"
-      }
-    ],
-    "user": {
-      "login": "shhuzen",
-      "html_url": "https://github.com/shhuzen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
-    }
-  },
-  {
     "number": 151,
     "title": "🛑 App liveness is down",
     "state": "open",
