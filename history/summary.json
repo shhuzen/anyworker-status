@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/anyworker.ai.ico",
     "slug": "anyworker-ai",
     "status": "up",
-    "uptime": "37.43%",
+    "uptime": "37.42%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "39.65%",
     "uptimeMonth": "35.30%",
-    "uptimeYear": "37.43%",
+    "uptimeYear": "37.42%",
     "time": 1763,
     "timeDay": 0,
     "timeWeek": 1993,
@@ -106,9 +106,9 @@
     "slug": "app-liveness",
     "status": "up",
     "uptime": "72.90%",
-    "uptimeDay": "48.66%",
+    "uptimeDay": "48.61%",
     "uptimeWeek": "50.08%",
-    "uptimeMonth": "55.29%",
+    "uptimeMonth": "55.28%",
     "uptimeYear": "72.90%",
     "time": 682,
     "timeDay": 0,
@@ -145,7 +145,7 @@
     "status": "up",
     "uptime": "33.42%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "57.41%",
+    "uptimeWeek": "57.42%",
     "uptimeMonth": "15.46%",
     "uptimeYear": "33.42%",
     "time": 721,
@@ -199,7 +199,7 @@
     "slug": "error-tracker",
     "status": "up",
     "uptime": "55.55%",
-    "uptimeDay": "4.86%",
+    "uptimeDay": "4.90%",
     "uptimeWeek": "20.36%",
     "uptimeMonth": "26.66%",
     "uptimeYear": "55.55%",
@@ -246,8 +246,8 @@
     "slug": "files-nextcloud",
     "status": "up",
     "uptime": "70.06%",
-    "uptimeDay": "10.76%",
-    "uptimeWeek": "51.15%",
+    "uptimeDay": "10.72%",
+    "uptimeWeek": "51.14%",
     "uptimeMonth": "64.78%",
     "uptimeYear": "70.06%",
     "time": 2155,
@@ -286,7 +286,7 @@
       "2026-12-28": 1001,
       "2026-12-29": 269,
       "2026-12-30": 1029,
-      "2026-12-31": 282
+      "2026-12-31": 283
     }
   },
   {
@@ -296,7 +296,7 @@
     "slug": "mail",
     "status": "down",
     "uptime": "64.94%",
-    "uptimeDay": "66.85%",
+    "uptimeDay": "66.81%",
     "uptimeWeek": "77.70%",
     "uptimeMonth": "69.09%",
     "uptimeYear": "64.94%",
@@ -339,7 +339,7 @@
       "2026-12-28": 333,
       "2026-12-29": 128,
       "2026-12-30": 498,
-      "2026-12-31": 1
+      "2026-12-31": 2
     }
   }
 ]
