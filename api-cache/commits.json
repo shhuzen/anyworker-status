@@ -1017,6 +1017,15 @@
   ],
   "error-tracker": [
     {
+      "sha": "b2ffba366df536c7af8989dbcd61ed74ed8e3730",
+      "commit": {
+        "message": "🟩 Error tracker is up (200 in 1024 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-31T03:31:57Z"
+        }
+      }
+    },
+    {
       "sha": "373cc405ed683c904590bb2a8331819e2a764db2",
       "commit": {
         "message": "🟥 Error tracker is down (0 in 0 ms) [skip ci] [upptime]",
@@ -1256,15 +1265,6 @@
         "message": "🟥 Error tracker is down (0 in 0 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-12-20T03:45:09Z"
-        }
-      }
-    },
-    {
-      "sha": "08dc11a26d397d56aa924a81e452d442c26a6696",
-      "commit": {
-        "message": "🟩 Error tracker is up (200 in 1019 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-12-20T01:40:37Z"
         }
       }
     }
@@ -1525,6 +1525,15 @@
   ],
   "mail": [
     {
+      "sha": "fa7e04b887e7ca1b9ccd3553bb3931d026fef67f",
+      "commit": {
+        "message": "🟩 Mail is up (200 in 2341 ms) [skip ci] [upptime]",
+        "committer": {
+          "date": "2026-12-31T03:32:04Z"
+        }
+      }
+    },
+    {
       "sha": "6a448e411cb44af5b9bb4941edca24c737d73b24",
       "commit": {
         "message": "🟥 Mail is down (0 in 0 ms) [skip ci] [upptime]",
@@ -1764,15 +1773,6 @@
         "message": "🟩 Mail is up (200 in 3613 ms) [skip ci] [upptime]",
         "committer": {
           "date": "2026-12-29T14:41:33Z"
-        }
-      }
-    },
-    {
-      "sha": "af8314f988e200ae793bcd77f125263589e9d490",
-      "commit": {
-        "message": "🟥 Mail is down (0 in 0 ms) [skip ci] [upptime]",
-        "committer": {
-          "date": "2026-12-29T14:40:47Z"
         }
       }
     }
