@@ -74,11 +74,11 @@
   {
     "number": 132,
     "title": "🛑 Error tracker is down",
-    "state": "open",
+    "state": "closed",
     "created_at": "2026-12-28T13:16:58Z",
-    "closed_at": null,
-    "updated_at": "2026-12-28T13:16:59Z",
-    "comments": 0,
+    "closed_at": "2026-12-31T03:31:59Z",
+    "updated_at": "2026-12-31T03:31:59Z",
+    "comments": 1,
     "html_url": "https://github.com/shhuzen/anyworker-status/issues/132",
     "body": "In [`1747bb0`](https://github.com/shhuzen/anyworker-status/commit/1747bb029526fd3ebab19dcde63854d42365df96\n), Error tracker (https://errors.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
     "labels": [
