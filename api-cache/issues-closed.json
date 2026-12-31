@@ -1,5 +1,29 @@
 [
   {
+    "number": 162,
+    "title": "🛑 Mail is down",
+    "state": "closed",
+    "created_at": "2026-12-31T07:44:47Z",
+    "closed_at": "2026-12-31T11:18:48Z",
+    "updated_at": "2026-12-31T11:18:49Z",
+    "comments": 1,
+    "html_url": "https://github.com/shhuzen/anyworker-status/issues/162",
+    "body": "In [`8adebba`](https://github.com/shhuzen/anyworker-status/commit/8adebba3020749ce4a5e528f99a0250fc7fe4e0d\n), Mail (https://mail.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
+    "labels": [
+      {
+        "name": "status"
+      },
+      {
+        "name": "mail"
+      }
+    ],
+    "user": {
+      "login": "shhuzen",
+      "html_url": "https://github.com/shhuzen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
+    }
+  },
+  {
     "number": 160,
     "title": "🛑 Mail is down",
     "state": "closed",
@@ -2367,30 +2391,6 @@
       },
       {
         "name": "mail"
-      }
-    ],
-    "user": {
-      "login": "shhuzen",
-      "html_url": "https://github.com/shhuzen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/126897529?v=4"
-    }
-  },
-  {
-    "number": 25,
-    "title": "🛑 Files (Nextcloud) is down",
-    "state": "closed",
-    "created_at": "2026-12-06T02:00:54Z",
-    "closed_at": "2026-12-07T18:57:07Z",
-    "updated_at": "2026-12-07T18:57:08Z",
-    "comments": 1,
-    "html_url": "https://github.com/shhuzen/anyworker-status/issues/25",
-    "body": "In [`801bcae`](https://github.com/shhuzen/anyworker-status/commit/801bcaee651afbd9f5261fd59e3f0bef930bb854\n), Files (Nextcloud) (https://disk.anyworker.ai) was **down**:\n- HTTP code: 0\n- Response time: 0 ms\n",
-    "labels": [
-      {
-        "name": "status"
-      },
-      {
-        "name": "files-nextcloud"
       }
     ],
     "user": {
